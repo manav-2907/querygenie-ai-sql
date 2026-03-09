@@ -1,0 +1,12 @@
+.env
+new_data.py
+sql_builder.py
+sql_builder_P.py
+sql_builder_updated_new.py
+testing2.py
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
